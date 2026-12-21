@@ -10,14 +10,14 @@
   },
   "devDependencies": {
     "elm-codegen": "^0.6.3",
-    "elm-optimize-level-2": "^0.3.5",
+    "elm-optimize-level-2": "^0.4.0",
     "elm-pages": "^3.0.27",
     "elm-review": "^2.13.5",
-    "elm-tooling": "^1.17.0",
+    "elm-tooling": "^1.21.0",
     "lamdera": "^0.19.1-1.2.1-1",
-    "vite": "^7.3.1"
+    "vite": "^8.4.4"
   },
   "dependencies": {
-    "@netlify/functions": "^5.1.2"
+    "@netlify/functions": "^7.0.0"
   }
 }
